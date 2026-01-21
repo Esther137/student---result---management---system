@@ -1,0 +1,52 @@
+# Student Management System (SMS)
+
+## Project Overview
+The **Student Management System (SMS)** is a simple web-based application built using **PHP and MySQL**.  
+It allows users to:
+
+- Add new student records
+- View all students
+- Edit student information
+- Delete student records
+
+This project demonstrates a full **Software Development Life Cycle (SDLC)** implementation, from requirements gathering to deployment.
+
+---
+
+## Features
+
+1. **Add Student** – Input student name, age, course, and grade.
+2. **View Students** – Display all student records in a table with options to edit or delete.
+3. **Edit Student** – Update existing student information.
+4. **Delete Student** – Remove student records from the database.
+
+---
+
+## Software Development Life Cycle (SDLC) Overview
+
+1. **Requirement Analysis**
+   - Identified the need for a system to manage student information with CRUD functionality.
+   - Decided to use PHP, MySQL, HTML/CSS.
+
+2. **System Design**
+   - Designed database `student_db` with a table `students` having columns: `id`, `name`, `age`, `course`, `grade`.
+   - Designed web forms for user interaction.
+
+3. **Implementation**
+   - Developed PHP files for CRUD operations (`add.php`, `view.php`, `edit.php`, `delete.php`).
+   - Ensured database connection using `db.php`.
+
+4. **Testing**
+   - Tested adding, viewing, editing, and deleting students to ensure proper functionality.
+
+5. **Deployment & Maintenance**
+   - Project is ready to be deployed on local server (XAMPP or similar).
+   - Pushed to GitHub for version control and future updates.
+
+---
+
+## Installation Instructions
+
+1. **Clone the repository**
+   ```bash
+   git clone <your-repo-URL>
